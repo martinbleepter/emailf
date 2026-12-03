@@ -1,21 +1,8 @@
-{
-  "name": "email-finder",
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
-  "dependencies": {
-    "next": "16.5.0",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
-    "@clerk/nextjs": "^6.42.3",
-    "@aws-sdk/client-bedrock-runtime": "^3.700.0",
-    "xlsx": "^0.18.5"
-  },
-  "devDependencies": {
-    "typescript": "^5.0.0",
-    "@types/node": "^20.0.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
-    "tailwindcss": "^4.0.0",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49"
-  }
+"dependencies": {
+  "next": "^16.0.10",
+  "react": "19.0.0",
+  "react-dom": "19.0.0",
+  "@clerk/nextjs": "latest-v6",
+  "@aws-sdk/client-bedrock-runtime": "^3.700.0",
+  "xlsx": "^0.18.5"
 }
