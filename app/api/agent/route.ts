@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { bedrock, MODEL_ID, SYSTEM_PROMPT } from '@/lib/bedrock';
+import { bedrock, MODEL_ID, SYSTEM_PROMPT } from '../../../lib/bedrock';
 import { InvokeModelCommand } from '@aws-sdk/client-bedrock-runtime';
 import * as XLSX from 'xlsx';
 
