@@ -3,4 +3,9 @@
 @tailwind components;
 @tailwind utilities;
 
-body { font-family: 'Poppins', sans-serif; background: #FFFFFF; color: #2D2D34; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFFFF;
+  color: #2D2D34;
+  overflow-x: hidden; /* Prevents side-scrolling on phones */
+}
